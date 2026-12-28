@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.kaspi-login-verify.example,evasion,https+www shortcut
+https://www.paypal.secure-check.example,evasion,brand in subdomain
+https://www.g00gle-account.example,evasion,look-alike characters
+https://www.astanait-mail.example,evasion,shortcut + brand
+https://www.rnicrosoft-support.example,evasion,look-alike characters
+http://green-garden.example,false_alarm,"no https, no www"
+https://library.city-school.example/catalog/2026/books/item?id=48213&lang=en,false_alarm,long path
+https://docs.team-project.example/reports/q4/summary.pdf,false_alarm,subdomain + path
+http://192.0.2.10/printer/status,false_alarm,IP address
+https://shop.example/account/login,false_alarm,login word
